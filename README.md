@@ -1,5 +1,5 @@
 
-<h1 align="center">👋 Hey there! I'm Shubham Jadhav 🚀</h1>
+<h1 align="center">👋 Hi, I'm Shubham Jadhav </h1>
 
 <h3 align="center">
   Full Stack Developer | MERN Stack Enthusiast | AI & Web Technology Explorer
