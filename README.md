@@ -189,4 +189,41 @@ Currently, I'm focused on **strengthening my software development skills**, buil
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubhamjadhav-94) 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918459353863)
 
+</div>
+
 ---
+
+<div align="left">
+  
+## ⚡ A Little More About Me
+
+</div>
+
+<div align="left">
+
+> *"Pressure is a privilege — it means you have something worth fighting for."*
+
+</div>
+
+<div align="left">
+
+- 🙏 A devoted follower of **Shree Swami Samarth** — discipline, strength, and surrender are my daily practices.
+- 📖 Studying the **Bhagavad Gita** — it shapes how I approach obstacles and self-doubt.
+- ☕ A big fan of coffee, **peaceful moments, and meaningful conversations**.
+- 🎧 I enjoy **listening to music** while working, learning, or relaxing.
+- 🌱 Always curious to **explore new ideas, learn new things, and grow as a person**.
+- 🗣️ Constantly improving my **English communication and confidence**.
+- 🎯 I believe in **staying humble, thinking positively, and giving my best**.
+- 🇮🇳 Based in **Maharashtra, India**.
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting! If you like what I'm building, consider dropping a ⭐ on a repo.**
+
+*Let's connect, collaborate, and build something the world will actually use.* 🚀
+
+</div>
